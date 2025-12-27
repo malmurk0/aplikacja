@@ -1,12 +1,21 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
 
-export default function App() {
+import {SafeAreaView, ScrollView, StyleSheet, Text, View} from 'react-native';
+//import MyComponent from './MyComponent';
+import Bmiapp from './Bmiapp';
+import Licznikkaloriizposilku from './Licznikkaloriizposilku';
+
+
+
+export function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+      <View style={styles.container}>
+<Licznikkaloriizposilku/>
+
+
+
+          <Bmiapp />
+
+      </View>
   );
 }
 
